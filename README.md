@@ -81,11 +81,6 @@ Key analytical steps include:
 
 ---
 
-##  How to Run
-
-### Step 1: Install Dependencies
-```bash
-pip install pandas numpy networkx
 
 AUTHOR
 Aditya Yadav
