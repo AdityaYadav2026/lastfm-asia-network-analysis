@@ -1,0 +1,75 @@
+LASTFM ASIA NETWORK ANALYSIS SUMMARY
+
+Real network statistics:\n       graph  nodes  edges  avg_degree  max_degree  density  transitivity  avg_clustering  connected_components  giant_component_nodes  giant_component_edges  giant_component_ratio  avg_shortest_path_giant  approx_diameter_giant
+real_network   7624  27806    7.294334       216.0 0.000957      0.178623        0.219418                     1                   7624                  27806                    1.0                 5.232237                     15
+
+Model comparison summary:\n                 metric  real_network      ER_mean       ER_std      BA_mean       BA_std      WS_mean       WS_std
+                  nodes   7624.000000  7624.000000 0.000000e+00  7624.000000 0.000000e+00  7624.000000 0.000000e+00
+                  edges  27806.000000 27806.000000 0.000000e+00 27806.000000 0.000000e+00 27806.000000 0.000000e+00
+             avg_degree      7.294334     7.294334 9.930137e-16     7.294334 9.930137e-16     7.294334 9.930137e-16
+             max_degree    216.000000    19.000000 1.732051e+00   378.000000 5.591511e+01    11.800000 8.366600e-01
+                density      0.000957     0.000957 0.000000e+00     0.000957 0.000000e+00     0.000957 0.000000e+00
+           transitivity      0.178623     0.000893 6.525770e-05     0.004904 8.754112e-05     0.480057 1.205821e-03
+         avg_clustering      0.219418     0.000886 1.162895e-04     0.008885 5.689805e-04     0.494712 1.341157e-03
+   connected_components      1.000000     5.400000 2.607681e+00     1.000000 0.000000e+00     1.000000 0.000000e+00
+  giant_component_nodes   7624.000000  7619.600000 2.607681e+00  7624.000000 0.000000e+00  7624.000000 0.000000e+00
+  giant_component_edges  27806.000000 27806.000000 0.000000e+00 27806.000000 0.000000e+00 27806.000000 0.000000e+00
+  giant_component_ratio      1.000000     0.999423 3.420358e-04     1.000000 0.000000e+00     1.000000 0.000000e+00
+avg_shortest_path_giant      5.232237     4.722541 1.672256e-03     3.895418 2.243068e-02     7.641831 2.754124e-02
+  approx_diameter_giant     15.000000     8.000000 0.000000e+00     6.200000 4.472136e-01    12.400000 5.477226e-01
+
+Community summary (top rows):\n community_id  size  dominant_target_label  dominant_label_share
+            0  1518                     17              0.881423
+            1  1420                     10              0.731690
+            2  1072                      0              0.899254
+            3   991                      6              0.459132
+            4   679                      5              0.455081
+            5   661                      3              0.732224
+            6   484                      8              0.830579
+            7   153                     11              0.862745
+            8   145                     16              0.848276
+            9   102                      2              0.617647
+
+Open question summary:\n                                                          question  num_communities_giant_component  modularity_giant_component  weighted_community_target_purity  mean_edge_jaccard  mean_non_edge_jaccard  difference_mean_jaccard
+Do follower relationships on LastFM exhibit music-taste homophily?                               43                    0.795976                          0.737277           0.144189               0.060326                 0.083864
+
+Music-taste homophily summary:\npair_type  n_pairs  mean_jaccard  median_jaccard  std_jaccard  ci95_low_mean  ci95_high_mean  share_same_community  share_same_target
+     edge     5000      0.144189        0.142933     0.076205       0.142106        0.146393                0.9436             0.8782
+ non_edge     5000      0.060326        0.049236     0.051846       0.059022        0.061717                0.1308             0.1198
+
+Top 10 nodes by degree:\n node  degree  target
+ 7237     216       0
+ 3530     175      17
+ 4785     174       6
+  524     172      15
+ 3450     159      17
+ 2510     140      14
+ 3597     124       0
+ 6101     119      10
+ 5127     119      17
+ 2854     119       0
+
+Top 10 nodes by PageRank:\n node  pagerank  target
+ 4811  0.003421      17
+ 4785  0.003261       6
+ 3530  0.002719      17
+ 7237  0.002581       0
+ 3450  0.002431      17
+ 2854  0.002356       0
+ 2510  0.002317      14
+  524  0.001967      15
+ 5127  0.001886      17
+ 6101  0.001776      10
+
+Top 10 nodes by approximate betweenness:\n node  betweenness_giant_approx  target
+ 7199                  0.089013      17
+ 7237                  0.082927       0
+ 2854                  0.078153       0
+ 4356                  0.062447       8
+ 6101                  0.050091      10
+ 5454                  0.045745      14
+ 5127                  0.044450      17
+ 4338                  0.040791       5
+ 3544                  0.036624       0
+ 3450                  0.036482      17
+

@@ -1,0 +1,2 @@
+question,num_communities_giant_component,modularity_giant_component,weighted_community_target_purity,mean_edge_jaccard,mean_non_edge_jaccard,difference_mean_jaccard
+Do follower relationships on LastFM exhibit music-taste homophily?,43,0.79597637043589,0.737277019937041,0.14418923296597058,0.060325713240156495,0.08386351972581409

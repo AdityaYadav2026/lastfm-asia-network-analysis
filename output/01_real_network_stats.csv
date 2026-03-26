@@ -1,0 +1,2 @@
+graph,nodes,edges,avg_degree,max_degree,density,transitivity,avg_clustering,connected_components,giant_component_nodes,giant_component_edges,giant_component_ratio,avg_shortest_path_giant,approx_diameter_giant
+real_network,7624,27806,7.2943336831059815,216.0,0.0009568849118596328,0.178622548153384,0.219418424327086,1,7624,27806,1.0,5.232237268915701,15
